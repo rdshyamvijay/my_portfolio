@@ -18,7 +18,7 @@ export const siteConfig = {
   description: makeCopy("Shyamkumar Selvakumar builds LLM-powered applications, backend integrations, and workflow automation.", "Shyamkumar Selvakumar entwickelt LLM-Anwendungen, Backend-Integrationen und Workflow-Automatisierung."),
   accentColor: "#1d4ed8",
   social: {
-    email: "rdshyamvijay99@gmail.com",
+    email: "shyam7.de@gmail.com",
     linkedin: "https://www.linkedin.com/in/shyamkumar7/",
     github: "https://github.com/rdshyamvijay",
   },
