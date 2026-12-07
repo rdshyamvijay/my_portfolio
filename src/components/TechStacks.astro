@@ -172,7 +172,7 @@ const fallbackHeading = {
                         >
                           {stack.icon ? (
                             <img
-                              src={stack.icon}
+                              src={import.meta.env.BASE_URL.replace(/\/$/, "") + stack.icon}
                               alt={`${stack.name} logo`}
                               loading="lazy"
                               class="h-8 w-8 object-contain"
@@ -237,7 +237,7 @@ const fallbackHeading = {
                       >
                         {stack.icon ? (
                           <img
-                            src={stack.icon}
+                            src={import.meta.env.BASE_URL.replace(/\/$/, "") + stack.icon}
                             alt={`${stack.name} logo`}
                             loading="lazy"
                             class="h-8 w-8 object-contain"

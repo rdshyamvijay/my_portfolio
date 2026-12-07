@@ -14,11 +14,8 @@ export const defaultLanguage: SupportedLanguage = "en";
 
 export const siteConfig = {
   name: makeCopy("Shyamkumar Selvakumar", "Shyamkumar Selvakumar"),
-  title: makeCopy("AI & Data Engineer", "KI- & Dateningenieur"),
-  description: makeCopy(
-    "Portfolio website of Shyamkumar Selvakumar",
-    "Portfolio-Website von Shyamkumar Selvakumar",
-  ),
+  title: makeCopy("AI Engineer | LLM Applications & Automation", "KI-Ingenieur | LLM-Anwendungen & Automatisierung"),
+  description: makeCopy("Shyamkumar Selvakumar builds LLM-powered applications, backend integrations, and workflow automation.", "Shyamkumar Selvakumar entwickelt LLM-Anwendungen, Backend-Integrationen und Workflow-Automatisierung."),
   accentColor: "#1d4ed8",
   social: {
     email: "rdshyamvijay99@gmail.com",
@@ -26,187 +23,52 @@ export const siteConfig = {
     github: "https://github.com/rdshyamvijay",
   },
   aboutMe: makeCopy(
-    "I’m an AI Engineer with a strong foundation in data engineering and analytics, focused on transforming complex data into intelligent, real-world applications. I design and build AI solutions, chatbots, and automation systems that streamline business processes and enhance decision-making. My work bridges LLMs, APIs, and data pipelines, turning raw information into meaningful, scalable AI products.",
-    "Ich bin KI-Ingenieur mit fundiertem Hintergrund in Data Engineering und Analytics und verwandle komplexe Daten in intelligente, praxisnahe Anwendungen. Ich konzipiere und entwickle KI-Lösungen, Chatbots und Automatisierungssysteme, die Geschäftsprozesse optimieren und bessere Entscheidungen ermöglichen. Meine Arbeit verbindet LLMs, APIs und Datenpipelines, um Rohdaten in aussagekräftige, skalierbare KI-Produkte zu verwandeln.",
+    "I build AI features that fit into real workflows. At Nexus Politics, I turned a chat into a structured form people could review before submitting. I’m a working student at Infineon and pursuing an M.Sc. in Artificial Intelligence at BTU Cottbus–Senftenberg.",
+    "Ich entwickle KI-Funktionen für konkrete Arbeitsabläufe. Bei Nexus Politics habe ich einen Chat entwickelt, der ein Formular vorbefüllt, das Nutzer:innen vor dem Absenden prüfen können. Ich bin Werkstudent bei Infineon und studiere Künstliche Intelligenz im Master an der BTU Cottbus–Senftenberg.",
   ),
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+  skills: ["Python", "TypeScript", "LLM APIs", "FastAPI", "n8n", "PostgreSQL"],
   techStacks: [],
   techStackSections: [
-    {
-      title: makeCopy("AI & Data Engineering", "KI- & Datenengineering"),
-      stacks: [
-        { name: "Python", icon: "/icons/python.svg", color: "#3776AB" },
-        { name: "SQL", icon: "/icons/sql.svg", color: "#336791" },
-        { name: "Snowflake", icon: "/icons/snowflake.svg", color: "#29B5E8" },
-        { name: "Power BI", icon: "/icons/powerbi.svg", color: "#F2C811" },
-        { name: "Tableau", icon: "/icons/tableau.svg", color: "#E8762C" },
-        { name: "MySQL", icon: "/icons/mysql.svg", color: "#4479A1" },
-        { name: "Oracle", icon: "/icons/oracle.svg", color: "#F80000" },
-        { name: "Informatica", icon: "/icons/informatica.svg", color: "#FF4F1F" },
-      ],
-    },
     {
       title: makeCopy("AI Applications & Automation", "KI-Anwendungen & Automatisierung"),
       stacks: [
         { name: "OpenAI", icon: "/icons/openai.svg", color: "#10A37F" },
         { name: "Gemini AI", icon: "/icons/gemini.svg", color: "#4285F4" },
         { name: "LangChain", icon: "/icons/langchain.svg", color: "#2A7DE1" },
-        { name: "Pinecone", icon: "/icons/pinecone.svg", color: "#00A388" },
         { name: "n8n", icon: "/icons/n8n.svg", color: "#FF6B6B" },
-        { name: "Lovable", icon: "/icons/lovable.svg", color: "#FF71CF" },
-        { name: "Cursor", icon: "/icons/cursor.svg", color: "#7950F2" },
-        { name: "CrewAI", icon: "/icons/crewai.svg", color: "#0EA5E9" },
       ],
     },
     {
       title: makeCopy("Cloud & DevOps", "Cloud & DevOps"),
       stacks: [
         { name: "AWS", icon: "/icons/aws.svg", color: "#FF9900" },
-        { name: "Firebase", icon: "/icons/firebase.svg", color: "#FFCA28" },
         { name: "Docker", icon: "/icons/docker.svg", color: "#0DB7ED" },
         { name: "Git", icon: "/icons/git.svg", color: "#F05032" },
         { name: "GitHub", icon: "/icons/github.svg", color: "#181717" },
-        { name: "Visual Studio Code", icon: "/icons/vscode.svg", color: "#0065A9" },
       ],
     },
     {
       title: makeCopy("Web Development", "Webentwicklung"),
       stacks: [
-        { name: "PHP", icon: "/icons/php.svg", color: "#777BB4" },
         { name: "Tailwind", icon: "/icons/tailwindcss.svg", color: "#38BDF8" },
+        { name: "Python", icon: "/icons/python.svg", color: "#3776AB" },
+        { name: "FastAPI", color: "#009688" },
+        { name: "PostgreSQL", color: "#336791" },
         { name: "React", icon: "/icons/react.svg", color: "#61DAFB" },
-        { name: "Blade", color: "#1A202C" },
         { name: "TypeScript", icon: "/icons/typescript.svg", color: "#3178C6" },
-        { name: "CSS", icon: "/icons/css3.svg", color: "#1572B6" },
       ],
     },
   ],
   projects: [
-    {
-      name: makeCopy("AI Tile Visualizer App", "AI Tile Visualizer App"),
-      description: makeCopy(
-        "AI-powered tile visualization and design recommendation system. A smart tool that uses AI to analyze and render real-time tile design patterns for interior and construction projects, helping users preview textures, colours, and spatial layouts before implementation.",
-        "KI-gestütztes System zur Kachelvisualisierung und Designempfehlung. Ein intelligentes Tool, das KI nutzt, um Fliesendesigns für Innenausbau- und Bauprojekte in Echtzeit zu analysieren und darzustellen, damit Nutzer Texturen, Farben und Raumlayouts vor der Umsetzung beurteilen können.",
-      ),
-      link: "https://github.com/rdshyamvijay/AI-Tile-Visualizer-app",
-      skills: [
-        "React",
-        "Tailwind CSS",
-        "Python",
-        "Gemini API",
-        "Firebase",
-        "REST API",
-      ],
-    },
-    {
-      name: makeCopy("Bürgergeld AI Form Assistant", "Bürgergeld AI Form Assistant"),
-      description: makeCopy(
-        "AI-powered dynamic form assistant built with Laravel 12 and Google Gemini. It helps Bürgergeld applicants complete complex government forms via an adaptive conversational interface, remembers previous answers, fills related sections automatically, and ensures compliance with official templates while delivering ready-to-submit PDFs.",
-        "KI-gestützter, dynamischer Formularassistent auf Basis von Laravel 12 und Google Gemini. Unterstützt Bürgergeld-Antragsteller:innen beim Ausfüllen komplexer Behördenformulare über eine adaptive, dialogbasierte Oberfläche, merkt sich Eingaben, füllt verwandte Abschnitte automatisch aus und stellt konforme, einreichfertige PDFs bereit.",
-      ),
-      link: "https://github.com/rdshyamvijay/Burgergeld-AI-Form-Assistant",
-      skills: [
-        "Laravel 12",
-        "PHP 8.3",
-        "Gemini API",
-        "PDFtk",
-        "Blade",
-        "REST API",
-      ],
-    },
-    {
-      name: makeCopy(
-        "Multi-AI Agent Customer Support System",
-        "Multi-KI-Agenten-Kundensupportsystem",
-      ),
-      description: makeCopy(
-        "An intelligent multi-agent framework for automating customer interactions. It orchestrates AI agents for ticket classification, query routing, and personalised responses, learning continuously from context and feedback.",
-        "Ein intelligentes Multi-Agenten-Framework zur Automatisierung von Kundeninteraktionen. Es koordiniert KI-Agenten für Ticketklassifizierung, Anfragenrouting und personalisierte Antworten und lernt fortlaufend aus Kontext und Feedback.",
-      ),
-      link: "https://github.com/rdshyamvijay/Multi-AI-Agent-CustomerSupport",
-      skills: [
-        "Python",
-        "LangChain",
-        "OpenAI API",
-        "CrewAI",
-        "FastAPI",
-      ],
-    },
-    {
-      name: makeCopy("IoT Sensor Data Forecasting System", "IoT-Sensordaten-Vorhersagesystem"),
-      description: makeCopy(
-        "Developed a data-driven pipeline to forecast environmental sensor readings such as temperature and humidity using time-series modelling. Built an automated workflow for data cleaning, trend analysis, and predictive visualisation to support real-time IoT monitoring.",
-        "Entwickelte eine datengetriebene Pipeline zur Vorhersage von Umweltsensordaten wie Temperatur und Luftfeuchtigkeit mit Zeitreihenmodellen. Implementierte einen automatisierten Workflow für Datenbereinigung, Trendanalyse und prognostische Visualisierung zur Unterstützung von Echtzeit-IoT-Monitoring.",
-      ),
-      link: "https://github.com/rdshyamvijay/sensor-data-forecasting-iot",
-      skills: [
-        "Python",
-        "pandas",
-        "scikit-learn",
-        "statsmodels",
-        "Random Forest",
-        "Matplotlib",
-        "Linear Regression",
-        "Seaborn",
-        "Jupyter Notebook",
-      ],
-    },
+    { name: makeCopy("Nexus Politics: AI Intake Widget", "Nexus Politics: KI-gestützte Erfassung"), description: makeCopy("Built a conversational intake feature that turns a citizen’s free-form concern into structured fields they can review before submitting. The underlying submission can still work if AI enrichment fails.", "Entwickelte eine Chat-Funktion, die Anliegen in strukturierte Formularfelder überträgt. Nutzer:innen können diese vor dem Absenden prüfen. Das Formular kann auch ohne erfolgreiche KI-Anreicherung übermittelt werden."), link: "https://nexuspolitics.org/en/get-involved/new/concern", skills: ["TypeScript","Mastra","LLM integration","Structured outputs"] },
+    { name: makeCopy("EdHorizon: Live Learning Platform", "EdHorizon: Lernplattform im Einsatz"), description: makeCopy("Built features for a live tutoring platform. Students can complete practice quizzes and share their results with their teacher; the app also supports homework and teacher feedback.", "Entwickelte Funktionen für eine Online-Nachhilfeplattform im laufenden Betrieb. Lernende können Übungsquizze bearbeiten und Ergebnisse mit Lehrkräften teilen. Die App unterstützt auch Hausaufgaben und Rückmeldungen."), link: "https://www.edhorizonlearning.com/app", skills: ["EdTech","Product engineering","Web development"] },
+    { name: makeCopy("Bürgergeld AI Form Assistant", "KI-Formularassistent für Bürgergeld"), description: makeCopy("Built a prototype that collects answers through a conversation and uses them to prefill a PDF form for review.", "Entwickelte einen Prototyp, der Eingaben im Dialog erfasst und damit ein PDF-Formular zur Prüfung vorbefüllt."), link: "https://github.com/rdshyamvijay/Burgergeld-AI-Form-Assistant", skills: ["Laravel","PHP","Gemini API","PDF"] },
+    { name: makeCopy("AI Tile Visualizer", "KI-Fliesenvisualisierung"), description: makeCopy("Built a prototype that lets users preview tile designs in a room photo using multimodal AI.", "Entwickelte einen Prototyp, mit dem sich Fliesendesigns mithilfe multimodaler KI in einem Raumfoto visualisieren lassen."), link: "https://github.com/rdshyamvijay/AI-Tile-Visualizer-app", skills: ["React","Gemini","Firebase"] },
   ],
   experience: [
-    {
-      company: makeCopy("Outlier", "Outlier"),
-      title: makeCopy("Coder – AI Trainer", "Coder – KI-Trainer:in"),
-      dateRange: makeCopy("Nov 2024 – Aug 2025", "Nov 2024 – Aug 2025"),
-      link: "https://outlier.ai/about-us",
-      bullets: makeArrayCopy(
-        [
-          "Built and tested agentic AI environments and function-calling workflows.",
-          "Conducted LLM evaluations and RLHF-based behavioral refinements.",
-          "Improved AI reasoning, automation, and multi-turn interaction accuracy.",
-        ],
-        [
-          "Entwickelte und testete agentische KI-Umgebungen sowie Function-Calling-Workflows.",
-          "Führte LLM-Evaluierungen und RLHF-basierte Verhaltensoptimierungen durch.",
-          "Verbesserte KI-Schlussfolgerung, Automatisierung und Genauigkeit mehrstufiger Interaktionen.",
-        ],
-      ),
-    },
-    {
-      company: makeCopy("Autup AI", "Autup AI"),
-      title: makeCopy("Co-Founder", "Mitgründer"),
-      dateRange: makeCopy("Jun 2023 – Sep 2024", "Jun 2023 – Sep 2024"),
-      link: undefined,
-      bullets: makeArrayCopy(
-        [
-          "Founded an AI automation startup serving small businesses.",
-          "Built chatbots, workflow tools, and end-to-end client automation.",
-          "Managed product, sales, and delivery across multiple AI projects.",
-        ],
-        [
-          "Gründete ein KI-Automatisierungs-Startup für kleine Unternehmen.",
-          "Entwickelte Chatbots, Workflow-Tools und End-to-End-Automatisierung für Kund:innen.",
-          "Verantwortete Produkt, Vertrieb und Delivery über mehrere KI-Projekte hinweg.",
-        ],
-      ),
-    },
-    {
-      company: makeCopy("Flex", "Flex"),
-      title: makeCopy("Associate Engineer – IT", "Associate Engineer – IT"),
-      dateRange: makeCopy("Oct 2021 – Sep 2023", "Okt 2021 – Sep 2023"),
-      link: "https://flex.com/",
-      bullets: makeArrayCopy(
-        [
-          "Developed ETL pipelines integrating 10M+ records daily across databases.",
-          "Automated dashboards and CI/CD workflows improving analytics efficiency.",
-          "Led data migration to Snowflake cutting processing costs by 25%.",
-        ],
-        [
-          "Entwickelte ETL-Pipelines, die täglich über 10 Mio. Datensätze über mehrere Datenbanken integrierten.",
-          "Automatisierte Dashboards und CI/CD-Workflows und steigerte so die Analytics-Effizienz.",
-          "Leitete die Datenmigration zu Snowflake und senkte die Verarbeitungskosten um 25 %.",
-        ],
-      ),
-    },
+    { company: makeCopy("Infineon Technologies", "Infineon Technologies"), title: makeCopy("Working Student", "Werkstudent"), dateRange: makeCopy("Current role", "Aktuelle Tätigkeit"), link: "https://www.infineon.com/", bullets: makeArrayCopy([], []) },
+    { company: makeCopy("Nexus Politics", "Nexus Politics"), title: makeCopy("AI Engineer | Scholarship Internship", "KI-Ingenieur | Stipendienpraktikum"), dateRange: makeCopy("Feb–Mar 2026", "Feb.–März 2026"), link: "https://nexuspolitics.org/", bullets: makeArrayCopy(["Built an LLM-powered chat widget that prefills a citizen concern form from a conversation.","Integrated structured classification into the submission workflow so the AI output could be reviewed before sending."], ["Entwickelte ein LLM-gestütztes Chat-Widget, das ein Formular für Bürgeranliegen aus dem Dialog vorbefüllt.","Integrierte eine strukturierte Klassifizierung in den Ablauf, sodass die KI-Ausgabe vor der Übermittlung geprüft werden kann."]) },
+    { company: makeCopy("Flex", "Flex"), title: makeCopy("Associate Software Engineer", "Associate Software Engineer"), dateRange: makeCopy("Oct 2021 – Sep 2023", "Okt. 2021 – Sept. 2023"), link: "https://flex.com/", bullets: makeArrayCopy(["Built and maintained ETL workflows and reporting pipelines for enterprise data."], ["Entwickelte und betreute ETL-Workflows und Reporting-Pipelines für Unternehmensdaten."]) },
   ],
   education: [
     {
@@ -215,7 +77,7 @@ export const siteConfig = {
         "Brandenburgische Technische Universität Cottbus-Senftenberg, Deutschland",
       ),
       degree: makeCopy("M.Sc. Artificial Intelligence", "M.Sc. Künstliche Intelligenz"),
-      dateRange: makeCopy("10/2023 – 10/2026 (expected)", "10/2023 – 10/2026 (erwartet)"),
+      dateRange: makeCopy("In progress", "Laufend"),
       achievements: makeArrayCopy([], []),
       link: "https://www.b-tu.de/",
     },
