@@ -95,8 +95,8 @@ const getAbbreviation = (stack: StackEntry) => {
 };
 
 const sectionHeading = {
-  en: "My Techstacks & Skills",
-  de: "Meine Techstacks & Skills",
+  en: "Technical Skills & Stack",
+  de: "Technische Kenntnisse & Tools",
 } as const;
 
 const fallbackHeading = {
@@ -155,7 +155,7 @@ const fallbackHeading = {
                   ></div>
                 </div>
 
-                <div class="grid grid-cols-2 gap-3">
+                <div class="grid grid-cols-1 min-[480px]:grid-cols-2 gap-3">
                   {section.stacks.map((stack) => {
                     const borderColor = stack.color ?? siteConfig.accentColor;
                     const borderTint = toAlpha(borderColor, "33") ?? borderColor;
@@ -167,7 +167,7 @@ const fallbackHeading = {
                         key={stack.name}
                       >
                         <div
-                          class="flex h-12 w-12 items-center justify-center rounded-md border bg-gray-50"
+                          class="flex h-9 w-9 shrink-0 items-center justify-center rounded-md border bg-gray-50"
                           style={`border-color: ${borderTint}; background-color: ${iconBg};`}
                         >
                           {stack.icon ? (
@@ -175,7 +175,7 @@ const fallbackHeading = {
                               src={import.meta.env.BASE_URL.replace(/\/$/, "") + stack.icon}
                               alt={`${stack.name} logo`}
                               loading="lazy"
-                              class="h-8 w-8 object-contain"
+                              class="h-6 w-6 object-contain"
                             />
                           ) : (
                             <span
@@ -186,7 +186,7 @@ const fallbackHeading = {
                             </span>
                           )}
                         </div>
-                        <span class="text-sm font-semibold text-gray-700">
+                        <span class="min-w-0 break-words text-sm font-semibold text-gray-700">
                           {stack.name}
                         </span>
                       </div>
@@ -220,7 +220,7 @@ const fallbackHeading = {
                   style={`background-color: ${headerAccent}`}
                 ></div>
               </div>
-              <div class="grid grid-cols-2 gap-3">
+              <div class="grid grid-cols-1 min-[480px]:grid-cols-2 gap-3">
                 {fallbackStacks.map((stack) => {
                   const borderColor = stack.color ?? siteConfig.accentColor;
                   const borderTint = toAlpha(borderColor, "33") ?? borderColor;
@@ -232,7 +232,7 @@ const fallbackHeading = {
                       key={stack.name}
                     >
                       <div
-                        class="flex h-12 w-12 items-center justify-center rounded-md border bg-gray-50"
+                        class="flex h-9 w-9 shrink-0 items-center justify-center rounded-md border bg-gray-50"
                         style={`border-color: ${borderTint}; background-color: ${iconBg};`}
                       >
                         {stack.icon ? (
@@ -240,7 +240,7 @@ const fallbackHeading = {
                             src={import.meta.env.BASE_URL.replace(/\/$/, "") + stack.icon}
                             alt={`${stack.name} logo`}
                             loading="lazy"
-                            class="h-8 w-8 object-contain"
+                            class="h-6 w-6 object-contain"
                           />
                         ) : (
                           <span
